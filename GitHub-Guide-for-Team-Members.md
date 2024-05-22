@@ -30,10 +30,10 @@ If you do want to use GitHub, that's a huge help! The first thing you should do 
 
 The second thing you want to do is set up your workspace. There are lots of ways to sync the files in your computer with GitHub. If you plan on using the git cli, you’re tech-savvy enough to not need a guide here. Other than that, there are basically three options: doing everything in github.com, downloading a program to help you sync files, or letting your code editor (IDE) do it for you, if it has that feature.
 
-We have step-by-step guides on syncing files and contributing with each of the three options in the Tools guide.
+We have step-by-step guides on syncing files and contributing with each of the three options in the [Tools guide](https://github.com/Hogwarts-Expansion-for-SDV/HogwartsWizardingWorld/wiki/GitHub-Guide-%E2%80%90-Tools).
 
 ## Your Workflow
-Explanations on how to sync files, commit, or push commits are in the Tools guide.
+Explanations on how to sync files, commit, or push commits are in the [Tools guide](https://github.com/Hogwarts-Expansion-for-SDV/HogwartsWizardingWorld/wiki/GitHub-Guide-%E2%80%90-Tools).
 1. Edit files to make changes
 1. Test these changes and make adjustments if necessary
 1. Sync your local files with this repository's
