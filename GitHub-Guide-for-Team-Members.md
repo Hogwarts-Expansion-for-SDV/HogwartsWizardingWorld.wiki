@@ -3,6 +3,9 @@ Using GitHub, we can keep our files in sync easily, without having to download h
 
 We've tried using it before and it didn't work, but there's something different this time: You don't need to use it if you don't want to! (You'll still need to download files from GitHub instead of the channel, but that only takes two clicks) GitHub has a learning curve, but you can opt out of it and post your updates on the #updates channel; an admin will update the GitHub repository for you.
 
+# If You're Already Familiar With GitHub
+This page contains detailed guides on each aspect of GitHub members may have to work with. If you're already familiar with GitHub, you may skip the rest of this guide. All information you need is in the README.md file, under Contribution Guidelines. Your first commit should be done in the initial-yourusername branch. Once you do it, an admin will merge it with main and give you permission to start committing to main.
+
 # Glossary
 - **Repository**: A project's page. Our main repository is the one you're looking at right now, including files, issues, wikis, etc.
 - **Commit**: A little entry in the history of your changes. Can include changes in more than one file, but should only ever include a single change. 
