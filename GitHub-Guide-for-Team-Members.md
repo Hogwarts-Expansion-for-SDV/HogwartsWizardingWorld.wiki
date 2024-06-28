@@ -23,7 +23,7 @@ This page contains detailed guides on each aspect of GitHub members may have to 
 ![Location of the code](https://i.imgur.com/802dnvf.png)
 - Before uploading your Hogwarts.zip file to the #update channel:
   - Add that strange code you wrote down to your message. If you forgot, try telling us when you last downloaded the mod files.
-  - If it’s not too much work, only include the files you’ve changed in Hogwarts.zip. If the only thing you’ve changed is Wands.json, upload a Hogwarts.zip with almost-empty folders so the path is still [CP] Hogwarts/Data/Wands.json.
+  - If it’s not too much work, include only the files you’ve changed in Hogwarts.zip. If you've changed less than four files, send them individually instead.
   - ![Example of an empty Hogwarts.zip](https://i.imgur.com/IebdW58.gif)
   - The files on your computer might be outdated by now, so as soon as your update is added to this repository, download the latest files from GitHub!
 
